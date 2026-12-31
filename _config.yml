@@ -195,6 +195,11 @@ collections:
 
 # Defaults
 defaults:
+  # unlisted page: keep out of the sitemap
+  - scope:
+      path: "veritrain-live"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
