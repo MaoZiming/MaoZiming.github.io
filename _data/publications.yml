@@ -10,7 +10,7 @@
   stars: "ray-project/ray"
 
 - title: "SkyNomad: On Using Multi-Region Spot Instances to Minimize AI Batch Job Cost"
-  authors: "Zhifei Li, Tian Xia, Ziming Mao, Zihan Zhou, Ethan J. Jackson, Jamison Kerney, Zhanghao Wu, Pratik Mishra, Yi Xu, Yifan Qiao, Scott Shenker, Ion Stoica"
+  authors: "Zhifei Li*, Tian Xia*, Ziming Mao, Zihan Zhou, Ethan J. Jackson, Jamison Kerney, Zhanghao Wu, Pratik Mishra, Yi Xu, Yifan Qiao, Scott Shenker, Ion Stoica"
   venue: "NSDI 2027"
   paper: "https://arxiv.org/abs/2601.06520"
 
@@ -43,7 +43,7 @@
   paper: "https://www.usenix.org/system/files/osdi26-mao-ziming-writeguards.pdf"
 
 - title: "UCCL-Tran: An Extensible Software Transport Layer for GPU Networking"
-  authors: "Yang Zhou, Zhongjie Chen, Ziming Mao, ChonLam Lao, Shuo Yang, Pravein Govindan Kannan, Xizhi Zhang, Jiaqi Gao, Yilong Zhao, Yongji Wu, Kaichao You, Fengyuan Ren, Zhiying Xu, Costin Raiciu, Ion Stoica"
+  authors: "Yang Zhou*, Zhongjie Chen*, Ziming Mao, ChonLam Lao, Shuo Yang, Pravein Govindan Kannan, Xizhi Zhang, Jiaqi Gao, Yilong Zhao, Yongji Wu, Kaichao You, Fengyuan Ren, Zhiying Xu, Costin Raiciu, Ion Stoica"
   venue: "OSDI 2026"
   paper: "https://arxiv.org/abs/2504.17307"
   code: "https://github.com/uccl-project/uccl"
@@ -99,7 +99,7 @@
   paper: "https://arxiv.org/abs/2612.17776"
 
 - title: "Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving"
-  authors: "Youhe Jiang, Ziming Mao, Jiayi Nie, Zeyu Cao, Taiyi Wang, Haoran Wu, Hanzhang Shen, Rika Antonova, Robert Mullins, Yi Xu, Binhang Yuan, Fangcheng Fu, Aakanksha Chowdhery, Adnan Aziz, Ion Stoica, Eiko Yoneki"
+  authors: "Youhe Jiang*, Ziming Mao*, Jiayi Nie*, Zeyu Cao, Taiyi Wang, Haoran Wu, Hanzhang Shen, Rika Antonova, Robert Mullins, Yi Xu, Binhang Yuan, Fangcheng Fu, Aakanksha Chowdhery, Adnan Aziz, Ion Stoica, Eiko Yoneki"
   venue: "arXiv 2026"
   paper: "https://arxiv.org/abs/2612.15982"
 
@@ -148,7 +148,7 @@
   stars: "skypilot-org/skypilot"
 
 - title: "Locality-aware Fair Scheduling in LLM Serving"
-  authors: "Shiyi Cao, Yichuan Wang, Ziming Mao, Pin-Lun Hsu, Liangsheng Yin, Tian Xia, Dacheng Li, Shu Liu, Yineng Zhang, Yang Zhou, Ying Sheng, Joseph Gonzalez, Ion Stoica"
+  authors: "Shiyi Cao*, Yichuan Wang*, Ziming Mao, Pin-Lun Hsu, Liangsheng Yin, Tian Xia, Dacheng Li, Shu Liu, Yineng Zhang, Yang Zhou, Ying Sheng, Joseph Gonzalez, Ion Stoica"
   venue: "arXiv 2025"
   paper: "https://arxiv.org/abs/2501.14312"
 
@@ -158,6 +158,7 @@
   award: "Best Student Paper Award"
   paper: "https://dl.acm.org/doi/10.1145/3627703.3650072"
   code: "https://github.com/Trinity-data-store/Trinity"
+  stars: "Trinity-data-store/Trinity"
 
 - title: "Can't Be Late: Optimizing Spot Instance Savings under Deadlines"
   authors: "Zhanghao Wu, Wei-Lin Chiang, Ziming Mao, Zongheng Yang, Eric Friedman, Scott Shenker, Ion Stoica"
@@ -165,6 +166,7 @@
   award: "Outstanding Paper Award"
   paper: "https://www.usenix.org/system/files/nsdi24-wu-zhanghao.pdf"
   code: "https://github.com/skypilot-org/spot-traces"
+  stars: "skypilot-org/spot-traces"
 
 - title: "Revisiting Cache Freshness for Emerging Real-Time Applications"
   authors: "Ziming Mao, Rishabh Iyer, Scott Shenker, Ion Stoica"
