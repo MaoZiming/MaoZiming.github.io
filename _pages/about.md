@@ -18,6 +18,8 @@ Hey, I am Ziming! I am a fourth-year PhD student at UC Berkeley, working with Pr
 
 I worked as a student researcher in Bytedance (seed) on multimodal pretrain infra (long context & memory efficiency). Earlier, I worked with <a style="text-decoration:none" href="https://scholar.google.com/citations?user=yYtLjp8AAAAJ&hl=en" target="_blank">Atul Adya</a> in Databricks on distributed systems and caching. During undergrad, I was advised by Prof. <a style="text-decoration:none" href="https://www.anuragkhandelwal.com/" target="_blank">Anurag Khandelwal</a>, Prof. <a style="text-decoration:none" href="http://www.cs.yale.edu/homes/radev/" target="_blank"> Dragomir Radev</a> at Yale, and Prof. <a style="text-decoration:none" href="http://www.cs.cmu.edu/~rvinayak/" target="_blank">Rashmi Vinayak</a> at CMU.
 
+My research has been supported by the <a style="text-decoration:none" href="https://research.google/programs-and-events/phd-fellowship/recipients/" target="_blank">Google PhD Fellowship</a>. My research has also received paper awards at <span style="color:green; font-style:italic">MLSys</span>, <span style="color:green; font-style:italic">EuroSys</span>, and <span style="color:green; font-style:italic">NSDI</span>.
+
 ## Research
 
 My research focuses on designing **networked systems for distributed training and inference**. My work spans GPU communication and computation, large model training and serving across heterogeneous resources, regions, and clouds, and efficient data processing, retrieval, and caching.

@@ -79,7 +79,7 @@
 
 - title: "UCCL-Fuse: Multi-GPU Fused Kernels for LLM Inference over RDMA"
   authors: "Xingyu Xiang, Lingfan Yu, Zhiying Xu, Ziming Mao, Haozheng Fan, Shi Jin, Minlan Yu, Jun Wu, Yida Wang, Yang Zhou"
-  venue: "Preprint 2026"
+  venue: "Under submission"
 
 - title: "mKernel: Fast Multi-GPU, Multi-Node Fused Kernels"
   authors: "Ziming Mao, Yihan Zhang, Shawn Wei Chew, Shuang Ma, Costin Raiciu, Yang Zhou, Scott Shenker, Ion Stoica"
