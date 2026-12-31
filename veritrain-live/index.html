@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<base target="_blank" rel="noopener">
 <title>VeriTrain (beta) Live</title>
 <meta name="claude:search" content="A live feed of checks on changes to machine-learning training frameworks such as TorchTitan, Megatron-LM, DeepSpeed and Transformers. Each row gives a change, its verdict (certified, refused or undecided) and how long a training run it stays acceptable for; rows expand to the responsible tensors and modules. Filter by framework and verdict, like a CI dashboard or status page.">
 <style>
@@ -36,7 +37,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px}
 <b>bit-identical</b> when every measured step gives exactly the reference's update, <b>certified</b> when it changes the
 numbers but its effect on training stays within batch-sampling noise (the spread data shuffling already causes)
 for the whole run, <b>refused</b> when it is shown not to, and <b>undecided</b> when the measured steps cannot tell yet.
-Updated 2026-12-31 22:54 UTC.</p>
+Updated 2026-12-31 23:02 UTC.</p>
 <div class="stats">
 <div class="card"><div class="k">Checks since 2026-12-22</div><div class="n">214</div><div class="sub">plus 15 control runs</div></div>
 <div class="card"><div class="k">Certified, values changed</div><div class="n" style="color:#1F4FA8">56</div></div>
