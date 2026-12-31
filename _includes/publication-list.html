@@ -4,5 +4,6 @@
 {{ pub.authors | replace: "Ziming Mao", "<u>Ziming Mao</u>" }}<br>
 <span style="color:green; font-style:italic">{{ pub.venue }}{% if pub.award %}, <strong>{{ pub.award }}</strong>{% endif %}</span>
 {% if pub.paper %}<br>[<a style="text-decoration:none" href="{{ pub.paper }}" target="_blank">Paper</a>]{% endif %}{% if pub.code %} [<a style="text-decoration:none" href="{{ pub.code }}" target="_blank">Code</a>]{% endif %}{% if pub.stars %} <a href="https://github.com/{{ pub.stars }}/stargazers" target="_blank"><img src="https://img.shields.io/github/stars/{{ pub.stars }}?style=social" alt="GitHub stars" style="vertical-align:middle"></a>{% endif %}
+{% if pub.impact %}<br><strong>Impact:</strong> {{ pub.impact }}{% endif %}
 </p>
 {% endfor %}

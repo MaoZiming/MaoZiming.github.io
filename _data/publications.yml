@@ -1,5 +1,5 @@
 # Single source for the publication list on the homepage and /publications/.
-# Listed in display order. Optional fields: award, paper, code, stars.
+# Listed in display order. Optional fields: award, paper, code, stars, impact.
 # stars: "owner/repo" shows a live GitHub star badge (via shields.io).
 
 - title: "Ray Data: A Dynamic and Scalable System for Heterogeneous Data Processing"
@@ -32,6 +32,7 @@
   paper: "https://arxiv.org/abs/2512.19849"
   code: "https://github.com/uccl-project/uccl/tree/main/ep"
   stars: "uccl-project/uccl"
+  impact: "Integrated in <a style='text-decoration:none' href='https://docs.nvidia.com/nemo/automodel/latest/apidocs/nemo_automodel/nemo_automodel.components.moe.uccl_ep.html' target='_blank'>NVIDIA NeMo AutoModel</a> and <a style='text-decoration:none' href='https://github.com/AMD-AGI/Primus/blob/main/docs/04-technical-guides/moe-training.md' target='_blank'>AMD Primus</a>"
 
 - title: "WriteGuards: Distributed Storage Support for Strongly Consistent Caches"
   authors: "Ziming Mao, Atul Adya, Jonathan Ellithorpe, Rishabh Iyer, Matei Zaharia, Scott Shenker, Ion Stoica"
@@ -44,6 +45,7 @@
   paper: "https://arxiv.org/abs/2504.17307"
   code: "https://github.com/uccl-project/uccl"
   stars: "uccl-project/uccl"
+  impact: "UCCL is integrated in <a style='text-decoration:none' href='https://github.com/ai-dynamo/nixl/releases/tag/0.9.0' target='_blank'>NVIDIA NIXL</a>, <a style='text-decoration:none' href='https://llm-d.ai/blog/llm-d-v0.5-sustaining-performance-at-scale' target='_blank'>llm-d</a>, and <a style='text-decoration:none' href='https://github.com/ROCm/TheRock/tree/main/external-builds/uccl' target='_blank'>AMD TheRock</a>"
 
 - title: "LEANN: A Low-Storage Vector Index"
   authors: "Yichuan Wang, Zhifei Li, Shu Liu, Yongji Wu, Ziming Mao, Yilong Zhao, Xiao Yan, Zhiying Xu, Yang Zhou, Ion Stoica, Sewon Min, Matei Zaharia, Joseph E. Gonzalez"
